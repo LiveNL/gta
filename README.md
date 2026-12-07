@@ -1,6 +1,8 @@
 # GTA I (1997)
 Haskell implementation of GTA I by Kevin Wilbrink and Jordi Wippert.
 
+Write-up: [GTA1 in Haskell](https://jordiwippert.nl/posts/2017-11-12-cs-gta/)
+
 Documentation can be found as Haddoc html in 'docs', or read as PDF; documentation.pdf
 
 https://github.com/LiveNL/gta/assets/5443727/49dd3109-f377-4614-ac1f-787b4ed535eb
